@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>泡芙ip_原创潮玩形象_品牌IP授权与联名</title>
+<meta name="description" content="泡芙ip官方站：原创潮玩形象泡芙ip的系列设定、盲盒与搪胶产品、品牌联名授权、线下快闪与粉丝创作社区，欢迎了解泡芙ip的完整故事。">
+<meta name="keywords" content="泡芙ip,原创潮玩形象,品牌IP授权,潮玩联名,泡芙ip盲盒,搪胶公仔">
+<meta name="author" content="泡芙ip">
+<link rel="canonical" href="https://www.paofu-ip.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "泡芙ip",
+  "alternateName": "泡芙IP",
+  "url": "https://www.paofu-ip.example/",
+  "logo": "https://www.paofu-ip.example/logo.png",
+  "description": "泡芙ip 是原创潮玩形象品牌，主营盲盒、搪胶公仔、毛绒挂件与品牌联名授权。",
+  "foundingDate": "2021-06-18",
+  "sameAs": [
+    "https://weibo.com/paofuip",
+    "https://www.xiaohongshu.com/user/paofuip"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "泡芙ip",
+  "url": "https://www.paofu-ip.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.paofu-ip.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1c1a2e;
+  --ink-soft:#4a4763;
+  --muted:#6f6c88;
+  --brand:#6b4fef;
+  --brand-deep:#3d2ba8;
+  --accent:#ff8fab;
+  --accent-soft:#ffe3ea;
+  --cream:#f6f4fb;
+  --card:#ffffff;
+  --line:#e2def2;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(61,43,168,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:92%;max-width:var(--max);margin:0 auto}
+.btn{
+  display:inline-block;padding:.75em 1.6em;border-radius:999px;font-weight:600;
+  background:var(--brand);color:#fff;border:2px solid var(--brand);
+  transition:transform .25s,background .25s,box-shadow .25s;
+  cursor:pointer;font-size:.95rem;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-deep);border-color:var(--brand-deep);transform:translateY(-2px);box-shadow:0 8px 22px rgba(61,43,168,.28)}
+.btn.ghost{background:transparent;color:var(--brand-deep);border-color:var(--brand)}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--brand);color:#fff}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+nav a{color:var(--ink-soft);font-weight:500;padding:.25em 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav a:hover,nav a:focus-visible{color:var(--brand-deep);border-color:var(--accent)}
+.nav-cta{display:flex;align-items:center;gap:.6rem}
+.burger{
+  display:none;background:none;border:1.5px solid var(--line);border-radius:12px;
+  width:44px;height:44px;cursor:pointer;padding:0;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;transition:.3s}
+.burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(900px 420px at 82% 12%, rgba(255,143,171,.28), transparent 62%),
+    radial-gradient(760px 420px at 12% 88%, rgba(107,79,239,.20), transparent 60%),
+    linear-gradient(160deg,#ffffff 0%,#f0ecff 100%);
+  padding:4.2rem 0 4.6rem;
+  overflow:hidden;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-deep);background:var(--accent-soft);padding:.35em 1em;border-radius:999px;margin-bottom:1rem;font-weight:700;
+}
+.hero h1{font-size:clamp(2rem,4.4vw,3.1rem);letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero-lead{font-size:1.06rem;color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-art{
+  background:#fff;border-radius:26px;padding:1rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);transform:rotate(-1.2deg);
+}
+.hero-art picture img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.floating-tag{
+  position:relative;display:inline-flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.4em 1em;font-size:.85rem;
+  color:var(--brand-deep);font-weight:600;box-shadow:var(--shadow);margin-top:1rem;
+}
+
+/* Sections */
+section{padding:4rem 0;scroll-margin-top:82px}
+.sec-head{max-width:46em;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.5rem,2.8vw,2.1rem)}
+.sec-head p{color:var(--muted);margin:0}
+.band-soft{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfc7f7}
+.card h3{font-size:1.1rem;margin-bottom:.5em}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:0}
+.card .ico{
+  width:44px;height:44px;border-radius:14px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;
+}
+
+/* Products with filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.45em 1.15em;
+  font-size:.9rem;color:var(--ink-soft);cursor:pointer;transition:.22s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.prod{
+  background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+}
+.prod:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.prod img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.prod-body{padding:.9rem 1rem 1.1rem;flex:1;display:flex;flex-direction:column;gap:.35rem}
+.prod-body h3{font-size:1rem;margin:0}
+.prod-body .meta{font-size:.82rem;color:var(--muted)}
+.prod-body p{font-size:.88rem;color:var(--ink-soft);margin:.2em 0 0}
+.prod-actions{display:flex;gap:.5rem;margin-top:.7rem}
+.mini-btn{
+  flex:1;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.4em .6em;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);font-weight:600;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b23b5c}
+.mini-btn.saved{background:#e8e4ff;border-color:var(--brand);color:var(--brand-deep)}
+.no-result{padding:2rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:16px;display:none}
+
+/* Timeline / story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.time-list{list-style:none;margin:0;padding:0}
+.time-list li{position:relative;padding-left:1.7rem;margin-bottom:1.2rem;color:var(--ink-soft)}
+.time-list li::before{
+  content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px rgba(107,79,239,.16);
+}
+.time-list strong{color:var(--ink);display:block;font-size:1rem}
+.story-art img{border-radius:22px;box-shadow:var(--shadow);width:100%}
+
+/* Collaboration */
+.collab-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.collab{
+  border-radius:var(--radius);background:#fff;border:1px solid var(--line);
+  padding:1.4rem;position:relative;overflow:hidden;
+}
+.collab::after{
+  content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;
+  background:linear-gradient(135deg,rgba(107,79,239,.18),rgba(255,143,171,.25));
+}
+.collab h3{font-size:1.05rem}
+.collab .tagline{font-size:.82rem;color:var(--brand-deep);font-weight:700;letter-spacing:.05em}
+.collab p{font-size:.93rem;color:var(--ink-soft);margin:.6em 0 0}
+
+/* FAQ */
+.faq{max-width:52em}
+.qa{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.qa button .plus{color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.qa.open button .plus{transform:rotate(45deg)}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.94rem}
+.qa .ans p{padding:0 1.2rem 1.1rem;margin:0}
+.qa.open .ans{max-height:320px}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 65%,#9a7bff);
+  color:#fff;border-radius:26px;padding:3rem 2rem;text-align:center;
+  box-shadow:0 18px 42px rgba(61,43,168,.28);
+}
+.cta h2{color:#fff;font-size:clamp(1.5rem,2.6vw,2rem)}
+.cta p{color:rgba(255,255,255,.86);max-width:40em;margin:0 auto 1.6rem}
+.cta .btn{background:#fff;color:var(--brand-deep);border-color:#fff}
+.cta .btn:hover{background:var(--accent-soft);border-color:var(--accent-soft)}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+
+/* Footer */
+footer.site{background:#1a1730;color:#cfcbe6;padding:3rem 0 1.6rem;margin-top:3rem}
+footer.site h3{color:#fff;font-size:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+.foot-grid li{margin-bottom:.5rem}
+.foot-grid a:hover,.foot-grid a:focus-visible{color:#fff;text-decoration:underline}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.85rem;color:#9d98bd;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.totop{
+  position:fixed;right:20px;bottom:22px;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-deep)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3,.collab-grid{grid-template-columns:repeat(2,1fr)}
+  .prod-grid{grid-template-columns:repeat(3,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .story{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav ul{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    gap:0;border-bottom:1px solid var(--line);padding:.5rem 0;display:none;box-shadow:0 12px 24px rgba(61,43,168,.10);
+  }
+  nav.open ul{display:flex}
+  nav ul li{padding:.35rem 1.2rem}
+  .burger{display:block}
+  .nav-cta .btn{display:none}
+  .grid-3,.collab-grid,.grid-4{grid-template-columns:1fr}
+  .prod-grid{grid-template-columns:repeat(2,1fr)}
+  section{padding:2.8rem 0}
+  .hero{padding:2.6rem 0 3rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{padding:2.2rem 1.2rem}
+}
+@media (max-width:480px){
+  .prod-grid{grid-template-columns:1fr}
+  .hero h1{font-size:1.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="泡芙ip 首页"><span class="dot" aria-hidden="true"></span>泡芙ip</a>
+    <nav id="primary-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">形象故事</a></li>
+        <li><a href="#products">系列产品</a></li>
+        <li><a href="#collab">联名授权</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">商务合作</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn ghost" href="#products">逛逛新品</a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">ORIGINAL CHARACTER BRAND</span>
+        <h1 id="hero-title">泡芙ip：把一口<em>柔软</em>做成能被收藏的形状</h1>
+        <p class="hero-lead">泡芙ip 是一个以“松弛、治愈、有点小倔强”为性格底色的原创潮玩形象。它诞生于一次关于城市午后与热牛奶的随手涂鸦，如今已成长为覆盖盲盒、搪胶公仔、毛绒挂件与品牌联名的完整 IP 体系。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#products">查看泡芙ip 全系列</a>
+          <a class="btn ghost" href="#story">阅读形象设定</a>
+        </div>
+        <div class="floating-tag"><span aria-hidden="true">★</span> 泡芙ip 线下快闪已走过 26 座城市</div>
+      </div>
+      <div class="hero-art">
+        <picture>
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1100&q=70"
+               alt="泡芙ip 主视觉：奶油色系泡芙造型公仔与手绘设定稿" width="1100" height="825" loading="eager">
+        </picture>
+      </div>
+    </div>
+  </section>
+
+  <section class="band-soft" id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="story-title">泡芙ip 的形象故事：从一张便签纸开始</h2>
+        <p>我们不急着给泡芙ip 一个宏大的世界观，而是先确定它的脾气与手感——这决定了它后来每一次握手、每一次亮相的方式。</p>
+      </div>
+      <div class="story">
+        <div class="story-art">
+          <img src="https://images.unsplash.com/photo-1579208575657-c595a05383b7?auto=format&fit=crop&w=900&q=70"
+               alt="泡芙ip 创作者工作台：设定稿、色卡与搪胶样件" width="900" height="600" loading="lazy">
+        </div>
+        <div>
+          <ul class="time-list">
+            <li><strong>2021 · 第一次打样</strong>泡芙ip 的首版设定稿只画了三笔：一个略微塌陷的顶部、一颗凸起的小圆点、一道总是向右歪的缝线。打样失败四次，第五次才拿到手感刚好的那一只。</li>
+            <li><strong>2022 · 第一次被喜欢</strong>泡芙ip 以 12 款基础系列进入线下展会，两周内收到超过 3,000 条手绘二创投稿，粉丝开始用“泡芙ip 的一天”记录日常。</li>
+            <li><strong>2024 · 第一次跨界</strong>与独立烘焙、唱片与服饰品牌推出联名款，泡芙ip 从“一个玩偶”变成一个可以被穿戴、被品尝、被播放的名字。</li>
+            <li><strong>2026 · 现在</strong>泡芙ip 已完成四代形象迭代，拥有常规系列、限定系列与收藏线，同时向艺术玩具与公益联名方向持续探索。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="products-title">泡芙ip 系列产品：按心情挑选一只</h2>
+        <p>每一款泡芙ip 都有独立编号与性格备注。使用下方筛选查看不同系列，点“喜欢”或“收藏”记录你的心动时刻。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="产品系列筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="blindbox" aria-pressed="false">盲盒</button>
+        <button class="chip" data-filter="vinyl" aria-pressed="false">搪胶公仔</button>
+        <button class="chip" data-filter="plush" aria-pressed="false">毛绒挂件</button>
+        <button class="chip" data-filter="limited" aria-pressed="false">限定收藏</button>
+      </div>
+
+      <div class="prod-grid" id="prodGrid">
+
+        <article class="prod" data-cat="blindbox">
+          <img src="https://images.unsplash.com/photo-1558060370-d644479cb6f7?auto=format&fit=crop&w=700&q=70"
+               alt="泡芙ip 午后盲盒系列单个包装与展开图" width="700" height="700" loading="lazy">
+          <div class="prod-body">
+            <h3>午后盲盒 · 第一弹</h3>
+            <span class="meta">盲盒 / 12 常规 + 1 隐藏</span>
+            <p>围绕“犯困、发呆、想喝冰饮”三个瞬间设计，隐藏款为奶油淋面版泡芙ip。</p>
+            <div class="prod-actions">
+              <button class="mini-btn like" data-likes="128" aria-label="喜欢 午后盲盒 第一弹">喜欢 <span>128</span></button>
+              <button class="mini-btn save" aria-label="收藏 午后盲盒 第一弹">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="vinyl">
+          <img src="https://images.unsplash.com/photo-1608889175123-8ee362201f81?auto=format&fit=crop&w=700&q=70"
+               alt="泡芙ip 搪胶公仔大号摆件正面" width="700" height="700" loading="lazy">
+          <div class="prod-body">
+            <h3>搪胶公仔 · 抱枕尺寸</h3>
+            <span class="meta">搪胶 / 22cm 桌面摆件</span>
+            <p>磨砂手感外壳，顶部圆点可拆卸，适合放在书桌与床头。</p>
+            <div class="prod-actions">
+              <button class="mini-btn like" data-likes="96" aria-label="喜欢 搪胶公仔 抱枕尺寸">喜欢 <span>96</span></button>
+              <button class="mini-btn save" aria-label="收藏 搪胶公仔 抱枕尺寸">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="plush">
+          <img src="https://images.unsplash.com/photo-1582450871972-ab5ca641643d?auto=format&fit=crop&w=700&q=70"
+               alt="泡芙ip 毛绒挂件挂在通勤包上" width="700" height="700" loading="lazy">
+          <div class="prod-body">
+            <h3>毛绒挂件 · 通勤款</h3>
+            <span class="meta">毛绒 / 8cm 挂件</span>
+            <p>短绒面料与加固挂环，泡芙ip 随包出行不塌形，附赠刺绣姓名布标。</p>
+            <div class="prod-actions">
+              <button class="mini-btn like" data-likes="214" aria-label="喜欢 毛绒挂件 通勤款">喜欢 <span>214</span></button>
+              <button class="mini-btn save" aria-label="收藏 毛绒挂件 通勤款">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="limited">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=70"
+               alt="泡芙ip 限定收藏款礼盒与编号卡片" width="700" height="700" loading="lazy">
+          <div class="prod-body">
+            <h3>限定收藏 · 霜雪编号版</h3>
+            <span class="meta">限定 / 全球 800 只</span>
+            <p>每只泡芙ip 附独立编号卡与手写风格证书，适合长期陈列。</p>
+            <div class="prod-actions">
+              <button class="mini-btn like" data-likes="301" aria-label="喜欢 限定收藏 霜雪编号版">喜欢 <span>301</span></button>
+              <button class="mini-btn save" aria-label="收藏 限定收藏 霜雪编号版">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="blindbox">
+          <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=700&q=70"
+               alt="泡芙ip 通勤日记盲盒六款并排陈列" width="700" height="700" loading="lazy">
+          <div class="prod-body">
+            <h3>通勤日记 · 六款套组</h3>
+            <span class="meta">盲盒 / 6 常规款</span>
+            <p>记录挤地铁、赶末班、加班摸鱼等场景，泡芙ip 表情跟着场景变化。</p>
+            <div class="prod-actions">
+              <button class="mini-btn like" data-likes="175" aria-label="喜欢 通勤日记 六款套组">喜欢 <span>175</span></button>
+              <button class="mini-btn save" aria-label="收藏 通勤日记 六款套组">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="vinyl">
+          <img src="https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?auto=format&fit=crop&w=700&q=70"
+               alt="泡芙ip 纯色哑光搪胶摆件侧面细节" width="700" height="700" loading="lazy">
+          <div class="prod-body">
+            <h3>搪胶公仔 · 纯色哑光</h3>
+            <span class="meta">搪胶 / 16cm 极简款</span>
+            <p>去掉多余涂装，仅保留泡芙ip 的轮廓与那颗小圆点，适合搭配桌面。</p>
+            <div class="prod-actions">
+              <button class="mini-btn like" data-likes="88" aria-label="喜欢 搪胶公仔 纯色哑光">喜欢 <span>88</span></button>
+              <button class="mini-btn save" aria-label="收藏 搪胶公仔 纯色哑光">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="plush">
+          <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=700&q=70"
+               alt="泡芙ip 冬季毛绒挂件与围巾款套装" width="700" height="700" loading="lazy">
+          <div class="prod-body">
+            <h3>冬日围巾款 · 毛绒</h3>
+            <span class="meta">毛绒 / 11cm 挂件</span>
+            <p>可拆卸针织围巾，泡芙ip 的耳朵在寒冷季节会稍稍下垂。</p>
+            <div class="prod-actions">
+              <button class="mini-btn like" data-likes="142" aria-label="喜欢 冬日围巾款 毛绒">喜欢 <span>142</span></button>
+              <button class="mini-btn save" aria-label="收藏 冬日围巾款 毛绒">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="limited">
+          <img src="https://images.unsplash.com/photo-1518818419601-72c8673f5852?auto=format&fit=crop&w=700&q=70"
+               alt="泡芙ip 艺术联名收藏款陈列在展台上" width="700" height="700" loading="lazy">
+          <div class="prod-body">
+            <h3>艺术联名 · 雾面收藏款</h3>
+            <span class="meta">限定 / 编号 0—500</span>
+            <p>与插画师合作重绘泡芙ip 身体纹理，附赠收藏手册与签名印刷卡。</p>
+            <div class="prod-actions">
+              <button class="mini-btn like" data-likes="257" aria-label="喜欢 艺术联名 雾面收藏款">喜欢 <span>257</span></button>
+              <button class="mini-btn save" aria-label="收藏 艺术联名 雾面收藏款">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的泡芙ip 系列，试试切换其他分类。</p>
+    </div>
+  </section>
+
+  <section class="band-soft" id="collab" aria-labelledby="collab-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="collab-title">泡芙ip 的联名与授权合作方向</h2>
+        <p>我们只做“能让泡芙ip 自然出现”的合作。以下是我们已经展开、并持续开放的三条路径。</p>
+      </div>
+      <div class="collab-grid">
+        <article class="collab">
+          <span class="tagline">产品授权</span>
+          <h3>日常用品联名</h3>
+          <p>泡芙ip 曾与咖啡、烘焙、文具与家居清洁品牌合作，输出包装插画、杯套、贴纸与限定礼盒。我们提供形象规范手册与打样支持，确保每一处泡芙ip 的线条都不跑偏。</p>
+        </article>
+        <article class="collab">
+          <span class="tagline">空间与活动</span>
+          <h3>快闪与主题空间</h3>
+          <p>从城市热气球到地铁站厅，泡芙ip 的快闪空间围绕“坐下来歇一会儿”展开：可触摸的大型装置、限定盖章与现场手绘。2026 年计划开放 40 个城市点位。</p>
+        </article>
+        <article class="collab">
+          <span class="tagline">内容与公益</span>
+          <h3>公益与创作者计划</h3>
+          <p>泡芙ip 每季度推出一款公益联名，部分收益用于支持青少年美术教育；同时长期开放“泡芙ip 二创计划”，优秀投稿可进入官方设定集或量产为迷你款。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">关于泡芙ip 的常见问题</h2>
+        <p>点击问题展开查看，若仍有疑问，可通过页面底部商务合作入口联系我们。</p>
+      </div>
+      <div class="faq">
+        <div class="qa">
+          <button aria-expanded="false"><span>泡芙ip 的盲盒隐藏款概率是多少？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>常规系列隐藏款投放比例约为 1/72，限定系列会以官方公告为准。每盒泡芙ip 均在出厂前完成外观复检，若收到瑕疵件可在签收后七日内申请更换。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false"><span>泡芙ip 是否接受个人创作者投稿？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>接受。我们每季度评选一次“泡芙ip 二创计划”，只要保留形象核心轮廓与顶部圆点，就可以自由改画场景、服饰与配色。入选作品会署名收录进官方设定集。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false"><span>品牌方如何申请泡芙ip 的授权？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>请通过商务合作邮箱提交品牌介绍、产品品类与预计渠道规模。我们通常在三至五个工作日内回复，并附上基础授权方案与形象规范手册。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false"><span>泡芙ip 公仔的日常清洁方式是什么？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>搪胶款建议使用微湿软布擦拭后自然阴干，避免长时间暴晒；毛绒款可局部手洗并使用中性洗涤剂，平铺晾干即可恢复蓬松。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="contact-title">让泡芙ip 出现在你的品牌里</h2>
+        <p>无论是产品联名、空间快闪还是内容共创，我们欢迎带着具体想法来聊。留下需求后，我们会在三个工作日内给出可执行的合作路径。</p>
+        <div class="cta-row">
+          <button class="btn" id="copyMail">复制商务邮箱</button>
+          <button class="btn ghost" id="shareBtn">分享本页</button>
+          <a class="btn ghost" href="#products">回到产品系列</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>泡芙ip</h3>
+        <p style="font-size:.92rem;color:#a9a4c9;max-width:24em">原创潮玩形象品牌，专注设计有手感、有脾气的泡芙ip，让日常多一点松弛的可能。</p>
+      </div>
+      <div>
+        <h3>了解泡芙ip</h3>
+        <ul>
+          <li><a href="#story">形象故事</a></li>
+          <li><a href="#products">系列产品</a></li>
+          <li><a href="#collab">联名授权</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持与帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">商务合作</a></li>
+          <li><a href="#products">产品筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>商务：business@paofu-ip.example</li>
+          <li>媒体：press@paofu-ip.example</li>
+          <li>城市快闪：闪店计划长期开放</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 泡芙ip 品牌官方站 · 保留所有权利</span>
+      <span>泡芙ip · 原创潮玩形象 · 品牌联名与授权</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('primary-nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // filter
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('#prodGrid .prod');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      items.forEach(function(it){
+        var match = (f === 'all' || it.getAttribute('data-cat') === f);
+        it.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      noResult.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  // like / save
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      span.textContent = base + (liked ? 1 : 0);
+      showToast(liked ? '已喜欢这一款泡芙ip' : '已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏到你的泡芙ip 清单' : '已取消收藏');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var qa = btn.parentElement;
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // toast
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // copy mail
+  document.getElementById('copyMail').addEventListener('click', function(){
+    var mail = 'business@paofu-ip.example';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(function(){
+        showToast('商务邮箱已复制：' + mail);
+      }).catch(function(){
+        showToast('商务邮箱：' + mail);
+      });
+    } else {
+      showToast('商务邮箱：' + mail);
+    }
+  });
+
+  // share
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'泡芙ip 官方站', text:'原创潮玩形象泡芙ip 的系列与联名', url:location.href})
+        .then(function(){ showToast('感谢分享泡芙ip'); })
+        .catch(function(){});
+    } else {
+      showToast('请复制地址栏链接分享给朋友');
+    }
+  });
+
+  // back to top
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    totop.classList.toggle('show', window.scrollY > 400);
+  });
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
